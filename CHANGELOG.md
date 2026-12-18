@@ -5,6 +5,13 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.3.1] - 2026-12-18
+
+### Changed
+- **`packaging` is no longer capped below 26.** The requirement was `^25.0` (`>=25.0,<26.0`)
+  and is now `>=25.0`, so a project that depends on this library can take `packaging` 26.
+  The library uses only `packaging.version.parse`, which 26 keeps. No code changed.
+
 ## [1.3.0] - 2026-11-24
 
 ### Added
